@@ -119,7 +119,8 @@
       "https://www.pilet-renaud.ch/fr/a-louer/plainpalais/appartement-2-pieces-jonction-9171": "2026-12-02T14:09",
       "https://www.pilet-renaud.ch/fr/a-louer/malagnou/appartement-15-piece-malagnou-9168": "2026-12-02T14:09",
       "https://www.pilet-renaud.ch/fr/a-louer/centre-ville/appartement-2-pieces-saint-gervais-9175": "2026-12-03T16:36",
-      "https://www.pilet-renaud.ch/fr/a-louer/servette/appartement-25-pieces-grand-pre-4971": "2026-12-03T16:36"
+      "https://www.pilet-renaud.ch/fr/a-louer/servette/appartement-25-pieces-grand-pre-4971": "2026-12-03T16:36",
+      "https://www.pilet-renaud.ch/fr/a-louer/trois-chenes/appartement-3-pieces-chene-bourg-2244": "2026-12-08T17:06"
     },
     "Moser Vernet & Cie": {
       "https://www.moservernet.ch": "2026-11-01T15:51",
@@ -282,7 +283,8 @@
       "https://www.moservernet.ch/louer/appartements-geneve/geneve/versoix-1290/promotion-isaac-machard-3-5-7-7": "2026-12-04T17:56",
       "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-1202/servette-rue-liotard-38-52m2-2": "2026-12-07T16:47",
       "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-1207/appartement-traversant-entierement-renove": "2026-12-07T16:47",
-      "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1202/servette-rue-liotard-38-52m2-2": "2026-12-08T05:30"
+      "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1202/servette-rue-liotard-38-52m2-2": "2026-12-08T05:30",
+      "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1203/appartement-de-charme-avec-deux-balcons": "2026-12-08T17:07"
     },
     "Comptoir Immobilier": {
       "https://comptoir-immo.ch": "2026-11-01T15:51",
@@ -416,7 +418,9 @@
       "https://www.gerofinance.ch/immo-3157-100277175-bel-appartement-situe-dernier-etage.html": "2026-11-06T19:19",
       "https://www.gerofinance.ch/5610-507060-geneve-bel-appartement-situe-au-dernier-etage": "2026-11-07T06:52",
       "https://www.gerofinance.ch/immo-3157-100277191-appartement-pieces-2eme-etage.html": "2026-11-09T19:57",
-      "https://www.gerofinance.ch/5551-502020-geneve-appartement-de-2-pieces-au-2eme-etage": "2026-11-10T05:51"
+      "https://www.gerofinance.ch/5551-502020-geneve-appartement-de-2-pieces-au-2eme-etage": "2026-11-10T05:51",
+      "https://www.gerofinance.ch/immo-3157-100277490-appartement-pieces-2eme-etage.html": "2026-12-08T17:07",
+      "https://www.gerofinance.ch/immo-3157-100277489-bel-appartement-pieces-9eme-etage.html": "2026-12-08T17:07"
     },
     "SPG": {
       "https://www.spg.ch": "2026-11-01T15:51",
@@ -1303,7 +1307,9 @@
       "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=cmiHdVm9vU5u93ep91NGxXGqfMOcovpr": "2026-12-07T16:48",
       "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=yo35SarZLmJB6yNGjucesda4dpIuc0hA": "2026-12-07T16:48",
       "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=o7VrCVOBFsauxGtNG3U2VLJ7T1b02LNS": "2026-12-08T05:31",
-      "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=cF9yBtRx15FJFiyrJWOqf8maR2nBe9S0": "2026-12-08T05:31"
+      "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=cF9yBtRx15FJFiyrJWOqf8maR2nBe9S0": "2026-12-08T05:31",
+      "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=Xzwfvt2IEi1QrA82GGFy9f72cjhJapYa": "2026-12-08T17:08",
+      "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=pQ3SjOr7jN4VvasoZvG9QQNWutwQEEFv": "2026-12-08T17:08"
     },
     "Bory & Cie": {
       "https://www.bory.ch": "2026-11-01T15:52",
@@ -1374,7 +1380,8 @@
       "https://www.rosset.ch/louer/appartement/appartement-de-25-pieces-au-3eme-etage-7434-000042?returnTo=%3Flocation%3DGen%25C3%25A8ve%26locationKind%3Dcanton%26types%3Dappartement%26maxPrice%3D1600": "2026-11-13T05:58",
       "https://www.rosset.ch/louer/appartement/appartement-de-25-pieces-au-3eme-etage-7434-000032?returnTo=%3Flocation%3DGen%25C3%25A8ve%26locationKind%3Dcanton%26types%3Dappartement%26maxPrice%3D1600": "2026-11-13T05:58",
       "https://www.rosset.ch/louer/appartement/appartement-de-25-pieces-au-4eme-etage-7434-000042?returnTo=%3Flocation%3DGen%25C3%25A8ve%26locationKind%3Dcanton%26types%3Dappartement%26maxPrice%3D1600": "2026-11-16T14:19",
-      "https://www.rosset.ch/louer/appartement/appartement-de-2-pieces-au-3eme-etage-situe-dans-un-immeuble-avec-ascenseur-dans-le-quartier-de-la-servette-1301-000032?returnTo=%3Flocation%3DGen%25C3%25A8ve%26locationKind%3Dcanton%26types%3Dappartement%26maxPrice%3D1600": "2026-12-05T00:50"
+      "https://www.rosset.ch/louer/appartement/appartement-de-2-pieces-au-3eme-etage-situe-dans-un-immeuble-avec-ascenseur-dans-le-quartier-de-la-servette-1301-000032?returnTo=%3Flocation%3DGen%25C3%25A8ve%26locationKind%3Dcanton%26types%3Dappartement%26maxPrice%3D1600": "2026-12-05T00:50",
+      "https://www.rosset.ch/louer/appartement/appartement-de-3-pieces-au-5eme-etage-debut-du-bail-15-decembre-2026-7592-000051?returnTo=%3Flocation%3DGen%25C3%25A8ve%26locationKind%3Dcanton%26types%3Dappartement%26maxPrice%3D1600": "2026-12-08T17:09"
     },
     "Grange & Cie": {},
     "Privera": {
