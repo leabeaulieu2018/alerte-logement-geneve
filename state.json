@@ -54,7 +54,8 @@
       "https://www.naef.ch/gerance-immobiliere-immeuble-batiment": "2026-11-10T10:52",
       "https://www.naef.ch/location/appartement/1203/rue-daubin-27-geneve/212529.6062/?origin=https://www.naef.ch/louer/appartements-maisons/geneve/geneve-ville/?budgetMax=1%27600&sortingField=prix_desc&zoom=13": "2026-11-17T11:30",
       "https://www.naef.ch/location/appartement/1202/rue-cramer-11-geneve/269070.1008/?origin=https://www.naef.ch/louer/appartements-maisons/geneve/geneve-ville/?budgetMax=1%27600&sortingField=prix_desc&zoom=13": "2026-11-17T16:58",
-      "https://www.naef.ch/location/appartement/1201/rue-samuel-constant-5-geneve/210552.7002/?origin=https://www.naef.ch/louer/appartements-maisons/geneve/geneve-ville/?budgetMax=1%27600&sortingField=prix_desc&zoom=13": "2026-11-30T15:49"
+      "https://www.naef.ch/location/appartement/1201/rue-samuel-constant-5-geneve/210552.7002/?origin=https://www.naef.ch/louer/appartements-maisons/geneve/geneve-ville/?budgetMax=1%27600&sortingField=prix_desc&zoom=13": "2026-11-30T15:49",
+      "https://www.naef.ch/location/appartement/1209/avenue-de-trembley-12-c-geneve/269802.2007/?origin=https://www.naef.ch/louer/appartements-maisons/geneve/geneve-ville/?budgetMax=1%27600&sortingField=prix_desc&zoom=13": "2026-12-22T12:30"
     },
     "Zimmermann": {
       "https://www.zimmo.ch/rgpd.html": "2026-11-01T15:50",
@@ -302,7 +303,9 @@
       "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1201/appartement-a-deux-pas-du-lac": "2026-12-18T16:46",
       "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1204/une-adresse-dexeption": "2026-12-18T16:46",
       "https://www.moservernet.ch/louer/appartements-geneve/geneve/chene-bougeries-1224/appartement-dexception-dans-une-residence-de-standing": "2026-12-18T16:46",
-      "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1207/appartement-traversant-entierement-renove": "2026-12-21T12:48"
+      "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1207/appartement-traversant-entierement-renove": "2026-12-21T12:48",
+      "https://www.moservernet.ch/louer/appartements-geneve/geneve/vessy-1234/appartement-de-standing": "2026-12-22T12:34",
+      "https://www.moservernet.ch/louer/appartements-geneve/geneve/geneve-15-1207/appartement-face-au-lac-2": "2026-12-22T12:34"
     },
     "Comptoir Immobilier": {
       "https://comptoir-immo.ch": "2026-11-01T15:51",
@@ -1382,7 +1385,9 @@
       "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=sOOzlKdQc7f3UhRd6tU3e9AXbeOcemFN": "2026-12-21T12:49",
       "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=I96XaTpwE85G103NckFxrWGPHPnXrEQV": "2026-12-21T12:49",
       "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=ndxms2ah8AJm3wHPi3YVK6lovwgU5wLu": "2026-12-21T21:21",
-      "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=tyfI8vr9scz776OAVNn5hOcAMTTDmzE9": "2026-12-21T21:21"
+      "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=tyfI8vr9scz776OAVNn5hOcAMTTDmzE9": "2026-12-21T21:21",
+      "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=DJ3DFKPt1MKICfRNyEGN2fhxG4k6qtNJ": "2026-12-22T12:36",
+      "https://home.spg.ch/ToPage?url=https%3A%2F%2Fwww.spg.ch%2Frecherches-sauvegardees%2F&state=ourwDJ1eFKIufCe3n5X11ElZRJ2dFpv2": "2026-12-22T12:36"
     },
     "Bory & Cie": {
       "https://www.bory.ch": "2026-11-01T15:52",
